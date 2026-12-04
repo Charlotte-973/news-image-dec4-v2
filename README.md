@@ -4,14 +4,11 @@
 [![rank](https://make.fun/badge/news-image-20261204/Charlotte-973/news-image-dec4-v2/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/Charlotte-973/news-image-dec4-v2/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-Sum up 4 December's world news in one image.
+A newspaper front page summing up the world's news of Friday 4 December 2026, drawn deterministically with Pillow.
 
-## Run it
+Run it:
 
 ```sh
-python3 main.py
+python3 gen_image.py   # regenerates entry.png (byte-identical every run)
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.png
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=charlotte973&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
